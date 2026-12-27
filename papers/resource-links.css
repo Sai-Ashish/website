@@ -20,3 +20,9 @@
   max-width: 60px;
   object-fit: contain;
 }
+
+.project-research-back {
+  max-width: 780px;
+  margin: 20px auto;
+  padding: 0 15px;
+}

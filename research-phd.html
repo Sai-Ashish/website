@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Sai Ashish Somayajula">
+    <meta name="description" content="PhD research at UC San Diego on trustworthy model adaptation: limited data, stable and continual learning, efficient fine-tuning, and text watermarking.">
+    <title>PhD Research | Sai Ashish Somayajula</title>
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="stylesheet.css?v=research-areas-20261227">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="index.html">Sai Ashish Somayajula</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="news.html">News</a>
+          <a class="is-active" aria-current="location" href="research.html">Research</a>
+          <a href="experience.html">Experience</a>
+          <a href="talks.html">Talks</a>
+          <a href="https://saiashish116.wixsite.com/website">My Writings</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="content-shell">
+      <nav class="research-tabs" aria-label="Research areas">
+        <a href="research.html">Overview</a>
+        <a href="research-oracle.html">Oracle research</a>
+        <a class="is-active" aria-current="page" href="research-phd.html">PhD research</a>
+      </nav>
+      <section class="page-heading research-intro">
+        <p class="eyebrow">UC San Diego · Doctoral research</p>
+        <h1>PhD research</h1>
+        <p class="research-lead">My PhD focused on <strong>trustworthy adaptation of pre-trained models</strong>, motivated by the challenges of using AI in healthcare.</p>
+        <p>Working with <a href="https://pengtaoxie.github.io">Prof. Pengtao Xie</a> at <a href="https://ucsd.edu">UC San Diego</a>, I studied how models can learn from scarce data, adapt to new settings, and make generated text identifiable. The work includes general NLP methods as well as healthcare applications.</p>
+        <nav class="research-nav" aria-label="PhD research sections">
+          <a href="#motivation">Motivation &amp; dissertation</a>
+          <a href="#phd-publications">Learning with limited data</a>
+          <a href="#adaptation">Model adaptation</a>
+          <a href="#watermarking">Text provenance</a>
+        </nav>
+      </section>
+
+      <section class="section-block research-story" id="motivation">
+        <h2>Motivation and dissertation</h2>
+        <p>The COVID-19 pandemic drew me to the problem of helping researchers make sense of rapidly growing biomedical evidence. In healthcare, labeled data can be scarce, data distributions vary across institutions, and the origin of generated content matters.</p>
+        <p>My dissertation, <a href="https://escholarship.org/content/qt60j170sg/qt60j170sg.pdf">Trustworthy Optimization of Pre-Trained Models for Healthcare: Generalizability, Adaptability, and Security</a>, addresses these challenges through data generation, model adaptation, and watermarking. It received the 2025–2026 <a href="https://ece.ucsd.edu/awards/student/2025-2026-ece-awards">Dr. William S.C. Chang Best Dissertation Award</a>.</p>
+      </section>
+
+      <section class="section-block research-publications" id="phd-publications">
+        <h2>Learning with limited data</h2>
+        <p>The text augmentation and Long COVID studies use downstream classification feedback to improve generated training examples. BFTSS studies a complementary approach: learning task-dependent relationships between token embeddings during low-resource fine-tuning.</p>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/covid-19.jpg" alt="Long COVID literature classification">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="https://www.nature.com/articles/s41598-023-48594-4" target="_blank" rel="noopener">Improving Long COVID-Related Text Classification: A Novel End-to-End Domain-Adaptive Paraphrasing Framework</a>
+            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://scholar.google.com/citations?user=19OfMHYAAAAJ&amp;hl=en">Onkar Litake</a>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=zoq2p34AAAAJ">Ramtin Hosseini</a>, <a href="https://www.nematilab.info/people/shamim/index.html">Shamim Nemati</a>, <a href="https://profiles.dom.pitt.edu/paccm/faculty_info.aspx/Wilson5159">David O. Wilson</a>, <a href="https://shileyeye.ucsd.edu/faculty/robert-weinreb">Robert N. Weinreb</a>, <a href="https://providers.ucsd.edu/details/22362/sleep-medicine-pulmonology-(lung)">Atul Malhotra</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
+            <p><em>Scientific Reports, Nature Portfolio</em>, 2024</p>
+            <p class="publication-links"><a href="https://www.nature.com/articles/s41598-023-48594-4">Paper</a></p>
+            <p>Uses a meta-weight network and multi-level optimization to reweight paraphrasing training data based on downstream Long COVID article-classification performance.</p>
+          </div>
+        </article>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/bftss.png" alt="Bi-level finetuning with task-dependent similarity structure">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="https://aclanthology.org/2023.findings-acl.544/" target="_blank" rel="noopener">Bi-level Finetuning with Task-dependent Similarity Structure for Low-resource Training</a>
+            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://lifengjin.github.io">Lifeng Jin</a>, <a href="https://freesunshine0316.github.io">Linfeng Song</a>, <a href="https://scholar.google.com.sg/citations?user=G3OMbFSm858C&amp;hl=en">Haitao Mi</a>, <a href="https://sites.google.com/view/dongyu888/">Dong Yu</a></p>
+            <p><em>Findings of the Association for Computational Linguistics (ACL), 2023</em></p>
+            <p class="publication-links"><a href="https://aclanthology.org/2023.findings-acl.544.pdf">Paper</a> / <a href="https://github.com/Sai-Ashish/BFTSS">Code</a></p>
+            <p>Learns a task-dependent token-similarity structure to form soft embeddings, allowing fine-tuning to update embeddings for tokens absent from the training text.</p>
+          </div>
+        </article>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/paper1.png" alt="End-to-end text augmentation framework">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00464/110434/A-Multi-Level-Optimization-Framework-for-End-to" target="_blank" rel="noopener">A Multi-Level Optimization Framework for End-to-End Text Augmentation</a>
+            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://freesunshine0316.github.io">Linfeng Song</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
+            <p><em>Transactions of the Association for Computational Linguistics (TACL), 2022</em></p>
+            <p class="publication-links"><a href="https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00464/2006965/tacl_a_00464.pdf">Paper</a> / <a href="https://github.com/Sai-Ashish/End-to-End-Text-Augmentation">Code</a> / <a href="https://underline.io/events/325/sessions/11394/lecture/54127-a-multi-level-optimization-framework-for-end-to-end-text-augmentation">Video</a></p>
+            <p>A three-level optimization framework that learns summarization-based text augmentation and a downstream classifier jointly, updating summarization-example weights using classification validation loss.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-block research-publications" id="adaptation">
+        <h2>Adapting models reliably and efficiently</h2>
+        <p>My NAACL work studies attention-guided weight mixing for stable fine-tuning on small datasets. AutoLoRA learns how to allocate low-rank adaptation capacity across model layers.</p>
+        <p>In a separate dissertation case study, I extended the fine-tuning framework to continual learning for early sepsis prediction, adapting a small clinical model as data from different hospitals became available sequentially. This work is described in <a href="https://escholarship.org/content/qt60j170sg/qt60j170sg.pdf">Chapter 7 of my dissertation</a>.</p>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/CN2.png" alt="Attention-guided weight mixup method overview">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="Child-tuning/index.html">Generalizable and Stable Finetuning of Pretrained Language Models on Low-Resource Texts</a>
+            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=RRzZk4YAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Li Zhang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=SatULfoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Abhishek Singh</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
+            <p><em>Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), 2024</em></p>
+            <p class="publication-links"><a href="https://arxiv.org/pdf/2403.12918">Paper</a> / <a href="https://github.com/Sai-Ashish/Attention_guided_weight_mixup_BLO">Code</a> / <a href="Child-tuning/Presentation-Poster/NAACL_2024_537_presentation.pdf">Slides</a> / <a href="Child-tuning/Presentation-Poster/NAACL_2024_537_poster.pdf">Poster</a> / <a href="https://www.youtube.com/watch?v=7F-6DeWMMxw">Video</a></p>
+            <p>Uses attention-guided weight mixup to learn the contribution of pre-trained and task-specific weights. Bi-level optimization on two training-data splits improves generalization and stability in the reported low-resource experiments.</p>
+          </div>
+        </article>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/Autolora.png" alt="AutoLoRA method overview">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="https://ruz048.github.io/autolora-website/" target="_blank" rel="noopener">AutoLoRA: Automatically Tuning Matrix Ranks in Low-Rank Adaptation Based on Meta Learning</a>
+            <p class="authors"><a href="https://scholar.google.com/citations?hl=en&amp;user=D7EXgU0AAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Ruiyi Zhang</a>, <a href="https://tongclass.ac.cn/author/rushi-qiang/">Rushi Qiang</a>, <strong>Sai Ashish Somayajula</strong>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
+            <p><em>Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), 2024</em></p>
+            <p class="publication-links"><a href="https://arxiv.org/pdf/2403.09113">Paper</a> / <a href="https://github.com/ruz048/AutoLoRA">Code</a></p>
+            <p>Uses meta-learning to learn selection variables for rank-one components, then thresholds those variables to determine the rank of each LoRA layer.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section-block research-publications" id="watermarking">
+        <h2>Identifying model-generated text</h2>
+        <p>Our token-specific watermarking method studies how to make watermarked text detectable while preserving semantic quality. This addresses output traceability alongside the dissertation’s work on data scarcity and adaptation.</p>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <img src="images/wateramark.png" alt="Token-specific watermarking overview">
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="Watermark/index.html">Token-Specific Watermarking with Enhanced Detectability and Semantic Coherence for Large Language Models</a>
+            <p class="authors"><a href="https://mignonjia.github.io">Mingjia Huo*</a>, <strong>Sai Ashish Somayajula*</strong>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://ruisizhang.com">Ruisi Zhang</a>, <a href="https://farinaz.eng.ucsd.edu">Farinaz Koushanfar</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
+            <p><em>International Conference on Machine Learning (ICML), 2024</em></p>
+            <p class="publication-links"><a href="https://proceedings.mlr.press/v235/huo24a.html">Paper</a> / <a href="https://arxiv.org/pdf/2402.18059.pdf">PDF</a> / <a href="https://github.com/mignonjia/TS_watermark">Code</a> / <a href="Watermark/Presentation-Poster/Watermark_presentation.pdf">Slides</a> / <a href="Watermark/Presentation-Poster/Watermark-36X60.pdf">Poster</a> / <a href="https://www.youtube.com/watch?v=zkLE9ORmrlk">Video</a></p>
+            <p>Uses lightweight networks to generate token-specific watermarking logits and vocabulary-splitting ratios, jointly optimizing watermark detectability and the semantic quality of generated text.</p>
+          </div>
+        </article>
+      </section>
+
+      <nav class="research-next" aria-label="More research">
+        <a href="research.html">← Research overview</a>
+        <a href="research-oracle.html">Oracle research →</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>I dedicate the knowledge I gain for the betterment of this society. My gratitude to the higher power that guides me on the right path!</p>
+    </footer>
+  </body>
+</html>

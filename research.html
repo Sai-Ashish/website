@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="Sai Ashish Somayajula">
+    <meta name="description" content="Research vision and focused overviews of enterprise AI at Oracle and PhD research at UC San Diego.">
     <title>Research | Sai Ashish Somayajula</title>
     <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="stylesheet.css">
+    <link rel="stylesheet" href="stylesheet.css?v=research-areas-20261227">
   </head>
   <body>
     <header class="site-header">
@@ -24,212 +25,50 @@
     </header>
 
     <main class="content-shell">
+      <nav class="research-tabs" aria-label="Research areas">
+        <a class="is-active" aria-current="page" href="research.html">Overview</a>
+        <a href="research-oracle.html">Oracle research</a>
+        <a href="research-phd.html">PhD research</a>
+      </nav>
       <section class="page-heading research-intro">
-        <p class="eyebrow">Research</p>
+        <p class="eyebrow">Research vision</p>
         <h1>Data agents for insights and discovery</h1>
-        <p class="research-lead">My long-term vision is to build <strong>data agents that help people turn complex data into reliable insights and scientific discoveries</strong>.</p>
-        <nav class="research-nav" aria-label="Research page sections">
-          <a href="#motivation">COVID-19 motivation</a>
-          <a href="#phd">PhD foundations</a>
-          <a href="#data-agents">Data agents at Oracle</a>
-          <a href="#publications">Selected publications</a>
-        </nav>
+        <p class="research-lead">My long-term vision is to build <strong>AI systems that help people make sense of complex data and uncover useful insights</strong>, with scientific discovery as a lasting motivation.</p>
+        <p>I am interested in how these systems use domain knowledge, learn from available evidence, and produce results people can examine. My research has taken shape in two settings: enterprise AI at Oracle and my doctoral work at UC San Diego.</p>
       </section>
 
-      <section class="section-block research-story" id="motivation">
-        <p class="eyebrow">The motivation</p>
-        <h2>Helping researchers make sense of emerging evidence</h2>
-        <p>The COVID-19 pandemic shaped the question that has guided my research: how can AI help experts extract useful knowledge when evidence is growing quickly and the need for answers is urgent? I became interested in language models that could help researchers analyze biomedical literature and data, connect findings, and inform new lines of investigation.</p>
-        <p>Healthcare made the challenges concrete. Useful models must learn from scarce labeled data, adapt as knowledge changes, and make it possible to trace generated content. These questions became the foundation of my PhD.</p>
-      </section>
-
-      <section class="section-block research-story" id="phd">
-        <p class="eyebrow">PhD · UC San Diego</p>
-        <h2>Building language models for specialized domains</h2>
-        <p>Working with <a href="https://pengtaoxie.github.io">Prof. Pengtao Xie</a> at <a href="https://ucsd.edu">UC San Diego</a>, I studied data scarcity, continual adaptation, and output traceability for pre-trained models, motivated by healthcare applications. My work includes text augmentation, stable language-model fine-tuning, and a continual-learning extension evaluated on early sepsis prediction across hospitals. Related work explores parameter-efficient adaptation. My research explored three areas:</p>
-        <ul class="research-themes">
-          <li><strong>Learn from limited evidence.</strong> Use feedback from downstream tasks to improve synthetic training data, including for Long COVID text classification.</li>
-          <li><strong>Adapt efficiently and reliably.</strong> Study stable fine-tuning on low-resource texts, continual adaptation across hospital datasets, and automatic rank selection for LoRA.</li>
-          <li><strong>Support attribution.</strong> Design text watermarks that balance detection of model-generated content with generation quality.</li>
-        </ul>
-        <p>My dissertation, <a href="https://escholarship.org/content/qt60j170sg/qt60j170sg.pdf">Trustworthy Optimization of Pre-Trained Models for Healthcare: Generalizability, Adaptability, and Security</a>, received the 2025–2026 <a href="https://ece.ucsd.edu/awards/student/2025-2026-ece-awards">Dr. William S.C. Chang Best Dissertation Award</a>. <a href="#phd-publications">Explore the PhD publications →</a></p>
-      </section>
-
-      <section class="section-block research-story" id="data-agents">
-        <p class="eyebrow">Enterprise AI · Oracle</p>
-        <h2>Data agents for enterprise analytics</h2>
-        <p>At Oracle, I worked with product and engineering teams on <strong>data agents for analytics and insight generation</strong>. The research focuses on understanding domain context, querying complex datasets, and checking answers against the underlying data.</p>
-        <h3>Grounding questions in domain meaning</h3>
-        <p>My work includes an ontology-driven semantic store that connects entities, metrics, relationships, and domain rules to enterprise data. This gives an agent context for interpreting a question and translating the user’s intent into an analysis.</p>
-        <h3>Turning intent into evidence through NL2SQL</h3>
-        <p>Reliable data access is a foundation for insight. I co-led <a href="papers/oraplan-sql.html"><strong>OraPlan-SQL</strong></a>, winner of the <a href="https://sig4kg.github.io/archer-bench/">2025 Archer NL2SQL Challenge</a>, and <a href="papers/soma-sql.html"><strong>SOMA-SQL</strong></a>, which <a href="https://blogs.oracle.com/cloud-infrastructure/oci-gen-ai-tops-spider-2-lite">reached #1 on Spider 2.0 Lite in April 2026</a>. These efforts address how agents interpret questions, plan queries, and use execution feedback to resolve ambiguity in enterprise data. I also contributed to <a href="papers/plsqlbench.html">PLSQLBench</a>, a benchmark that evaluates executable PL/SQL generation and repair using execution-based tests in single-turn and multi-turn settings.</p>
-        <h3>Toward insights and discovery</h3>
-        <p>At Oracle, I also <strong>architected and led the development of an insights agent</strong> combining enterprise data, logs, documentation, and business context to identify anomalies and investigate root causes. I partnered with product and engineering teams to integrate it into support workflows, <strong>reducing root cause analysis from hours to just a few minutes</strong>.</p>
-        <p>This work informs my interest in agents that can take an investigation further: examine patterns, test possible explanations, and suggest useful follow-up questions, with evidence people can inspect.</p>
-      </section>
-
-      <section class="section-block research-story" id="publications">
-        <p class="eyebrow">Publications</p>
-        <h2>Selected publications</h2>
-        <p>My publications span database agents at Oracle and language models for specialized domains during my PhD.</p>
-      </section>
-
-      <section class="section-block research-publications" id="sql-publications">
-        <h3>Language models for databases</h3>
-        <p>At Oracle, my collaborators and I developed methods for planning SQL queries and resolving ambiguity in natural-language requests. We also introduced PLSQLBench to evaluate language models on generating, modifying, debugging, and repairing executable PL/SQL programs using execution-based tests.</p>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <a href="images/sql/oraplan-archer-leaderboard.jpg" aria-label="View full-size Archer leaderboard figure">
-              <img class="sql-thumbnail" src="images/sql/oraplan-archer-leaderboard.jpg" width="2000" height="800" loading="lazy" alt="OraPlan-SQL placed first in English and Chinese on the 2025 Archer Challenge.">
-            </a>
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="papers/oraplan-sql.html">OraPlan-SQL: A Planning-Centric Framework for Complex Bilingual NL2SQL Reasoning</a>
-            <p class="authors"><a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://blogs.oracle.com/authors/syed-fahad-allam-shah/">Syed Fahad Allam Shah</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
-            <p><em>IJCKG 2025 · Proceedings published in 2026, pp. 537–544</em></p>
-            <p class="publication-links"><a href="https://doi.org/10.1007/978-981-95-5009-8_39">Paper</a> / <a href="https://arxiv.org/pdf/2510.23870">PDF</a> / <a href="https://sig4kg.github.io/archer-bench/">Leaderboard</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=22">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=1065">Video</a> / <a href="https://blogs.oracle.com/cloud-infrastructure/oracle-wins-archer-nl2sql-challenge">Oracle article</a></p>
-            <p>OraPlan-SQL generates stepwise natural-language plans before producing SQL. It combines feedback-guided planner prompt refinement, bilingual entity-linking guidelines, and majority voting over the execution results of queries generated from diverse plans.</p>
-          </div>
-        </article>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <a href="images/sql/soma-sql-leaderboard.jpg" aria-label="View full-size SOMA-SQL leaderboard screenshot">
-              <img class="sql-thumbnail" src="images/sql/soma-sql-leaderboard.jpg" width="1150" height="597" loading="lazy" alt="Spider 2.0 Lite leaderboard with Oracle’s SOMA-SQL highlighted in first place at 72.02% execution accuracy in April 2026.">
-            </a>
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="papers/soma-sql.html">SOMA-SQL: Resolving Multi-Source Ambiguity in NL-to-SQL via Synthetic Log and Execution Probing</a>
-            <p class="authors"><strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <a href="https://blogs.oracle.com/authors/chuanlei/">Chuan Lei</a>, <a href="https://aclanthology.org/people/fjona-parllaku/">Fjona Parllaku</a>, <a href="https://aclanthology.org/people/daniel-garcia/">Daniel Garcia</a>, <a href="https://aclanthology.org/people/rongguang-wang/">Rongguang Wang</a>, <a href="https://blogs.oracle.com/authors/syed-fahad-allam-shah/">Syed Fahad Allam Shah</a>, <a href="https://blogs.oracle.com/authors/ankanbansal/">Ankan Bansal</a>, <a href="https://aclanthology.org/people/sujeeth-bharadwaj/">Sujeeth Bharadwaj</a>, <a href="https://blogs.oracle.com/authors/taotsheng/">Tao Sheng</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
-            <p><em>arXiv preprint, June 2026</em></p>
-            <p class="publication-links"><a href="https://arxiv.org/abs/2606.11424">Paper</a> / <a href="https://arxiv.org/pdf/2606.11424">PDF</a> / <a href="https://spider2-sql.github.io/">Leaderboard</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=43">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=2013">Video</a> / <a href="https://blogs.oracle.com/cloud-infrastructure/oci-gen-ai-tops-spider-2-lite">Oracle article</a></p>
-            <p>SOMA-SQL uses synthetic query logs and targeted database probes to resolve ambiguity across questions, schemas, and candidate SQL interpretations. It uses the resulting evidence for SQL selection and repair, and ranked first on Spider 2.0 Lite in April 2026 with 72.02% execution accuracy.</p>
-          </div>
-        </article>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <a href="papers/plsqlbench.html#product-report">
-              <img class="sql-thumbnail" src="images/sql/plsqlbench-report-thumb.jpg" width="540" height="360" loading="lazy" alt="See how PLSQLBench tests a sales report as date filtering and stock warnings are added.">
-            </a>
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="papers/plsqlbench.html">PLSQLBench: Benchmarking LLM Systems for Executable Procedural Database Programming</a>
-            <p class="authors"><a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <a href="https://www.cs.cmu.edu/~lboytsov/">Leonid Boytsov</a>, <a href="https://aclanthology.org/people/daniel-w-peterson/">Daniel W. Peterson</a>, <a href="https://aclanthology.org/people/pramuditha-perera/">Pramuditha Perera</a>, <a href="https://aclanthology.org/people/rongguang-wang/">Rongguang Wang</a>, <strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://aclanthology.org/people/syed-hamza-rafique/">Syed Hamza Rafique</a>, <a href="https://aclanthology.org/people/rohit-saini/">Rohit Saini</a>, <a href="https://aclanthology.org/people/shubham-pathak/">Shubham Pathak</a>, <a href="https://aclanthology.org/people/sujeeth-bharadwaj/">Sujeeth Bharadwaj</a>, <a href="https://blogs.oracle.com/authors/taotsheng/">Tao Sheng</a>, <a href="https://aclanthology.org/people/graham-horwood/">Graham Horwood</a>, <a href="https://aclanthology.org/people/fahad-shah/">Fahad Shah</a>, <a href="https://blogs.oracle.com/authors/ankanbansal/">Ankan Bansal</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
-            <p><em>EMNLP 2026 Industry Track, pp. 2625–2646</em></p>
-            <p class="publication-links"><a href="https://aclanthology.org/2026.emnlp-industry.155/">Paper</a> / <a href="https://aclanthology.org/2026.emnlp-industry.155.pdf">PDF</a> / <a href="https://github.com/oracle-samples/plsqlbench">Code</a> / <a href="https://github.com/oracle-samples/plsqlbench/tree/main/datasets">Dataset</a> / <a href="https://plsqlbench.github.io/#leaderboard">Leaderboard</a> / <a href="https://github.com/oracle-samples/plsqlbench/archive/refs/heads/main.zip">Download</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=49">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=2175">Video</a></p>
-            <p>PLSQLBench evaluates read-only PL/SQL generation, modification, debugging, and repair through execution-based tests. The full benchmark contains 2,865 instances, including 271 multi-turn conversations; the public release contains 2,391 development instances.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section-block research-publications" id="phd-publications">
-        <h3>Learning from scarce data</h3>
-        <p>
-          The Long COVID and text augmentation studies use downstream classification feedback to improve generated training examples. BFTSS instead learns a task-dependent similarity structure for token embeddings in low-resource fine-tuning.
-        </p>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/covid-19.jpg" alt="Long COVID literature classification">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="https://www.nature.com/articles/s41598-023-48594-4" target="_blank" rel="noopener">Improving Long COVID-Related Text Classification: A Novel End-to-End Domain-Adaptive Paraphrasing Framework</a>
-            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://scholar.google.com/citations?user=19OfMHYAAAAJ&amp;hl=en">Onkar Litake</a>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=zoq2p34AAAAJ">Ramtin Hosseini</a>, <a href="https://www.nematilab.info/people/shamim/index.html">Shamim Nemati</a>, <a href="https://profiles.dom.pitt.edu/paccm/faculty_info.aspx/Wilson5159">David O. Wilson</a>, <a href="https://shileyeye.ucsd.edu/faculty/robert-weinreb">Robert N. Weinreb</a>, <a href="https://providers.ucsd.edu/details/22362/sleep-medicine-pulmonology-(lung)">Atul Malhotra</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
-            <p><em>Scientific Reports, Nature Portfolio</em>, 2024</p>
-            <p class="publication-links"><a href="https://www.nature.com/articles/s41598-023-48594-4">Paper</a></p>
-            <p>Uses a meta-weight network and multi-level optimization to reweight paraphrasing training data based on downstream Long COVID article-classification performance.</p>
-          </div>
-        </article>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/bftss.png" alt="Bi-level finetuning with task-dependent similarity structure">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="https://aclanthology.org/2023.findings-acl.544/" target="_blank" rel="noopener">Bi-level Finetuning with Task-dependent Similarity Structure for Low-resource Training</a>
-            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://lifengjin.github.io">Lifeng Jin</a>, <a href="https://freesunshine0316.github.io">Linfeng Song</a>, <a href="https://scholar.google.com.sg/citations?user=G3OMbFSm858C&amp;hl=en">Haitao Mi</a>, <a href="https://sites.google.com/view/dongyu888/">Dong Yu</a></p>
-            <p><em>Findings of the Association for Computational Linguistics (ACL), 2023</em></p>
-            <p class="publication-links"><a href="https://aclanthology.org/2023.findings-acl.544.pdf">Paper</a> / <a href="https://github.com/Sai-Ashish/BFTSS">Code</a></p>
-            <p>Learns a task-dependent token-similarity structure to form soft embeddings, allowing fine-tuning to update embeddings for tokens absent from the training text.</p>
-          </div>
-        </article>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/paper1.png" alt="End-to-end text augmentation framework">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00464/110434/A-Multi-Level-Optimization-Framework-for-End-to" target="_blank" rel="noopener">A Multi-Level Optimization Framework for End-to-End Text Augmentation</a>
-            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://freesunshine0316.github.io">Linfeng Song</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
-            <p><em>Transactions of the Association for Computational Linguistics (TACL), 2022</em></p>
-            <p class="publication-links"><a href="https://direct.mit.edu/tacl/article-pdf/doi/10.1162/tacl_a_00464/2006965/tacl_a_00464.pdf">Paper</a> / <a href="https://github.com/Sai-Ashish/End-to-End-Text-Augmentation">Code</a> / <a href="https://underline.io/events/325/sessions/11394/lecture/54127-a-multi-level-optimization-framework-for-end-to-end-text-augmentation">Video</a></p>
-            <p>A three-level optimization framework that learns summarization-based text augmentation and a downstream classifier jointly, updating summarization-example weights using classification validation loss.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section-block research-publications">
-        <h3>Stable adaptation to specialized domains</h3>
-        <p>
-          Fine-tuning on small datasets can lead to overfitting and unstable results. This work learns how to mix pre-trained and task-specific weights using attention parameters optimized on a separate training-data split.
-        </p>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/CN2.png" alt="Attention-guided weight mixup method overview">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="Child-tuning/index.html">Generalizable and Stable Finetuning of Pretrained Language Models on Low-Resource Texts</a>
-            <p class="authors"><strong>Sai Ashish Somayajula</strong>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=RRzZk4YAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Li Zhang</a>, <a href="https://scholar.google.com/citations?hl=en&amp;user=SatULfoAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Abhishek Singh</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
-            <p><em>Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), 2024</em></p>
-            <p class="publication-links"><a href="https://arxiv.org/pdf/2403.12918">Paper</a> / <a href="https://github.com/Sai-Ashish/Attention_guided_weight_mixup_BLO">Code</a> / <a href="Child-tuning/Presentation-Poster/NAACL_2024_537_presentation.pdf">Slides</a> / <a href="Child-tuning/Presentation-Poster/NAACL_2024_537_poster.pdf">Poster</a> / <a href="https://www.youtube.com/watch?v=7F-6DeWMMxw">Video</a></p>
-            <p>Uses attention-guided weight mixup to learn the contribution of pre-trained and task-specific weights. Bi-level optimization on two training-data splits improves generalization and stability in the reported low-resource experiments.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section-block research-publications">
-        <h3>Making adaptation more efficient</h3>
-        <p>
-          Adapting large models also requires controlling computational cost. AutoLoRA uses meta-learning to choose the rank of each low-rank adaptation matrix, tailoring adaptation capacity to the downstream task.
-        </p>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/Autolora.png" alt="AutoLoRA method overview">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="https://ruz048.github.io/autolora-website/" target="_blank" rel="noopener">AutoLoRA: Automatically Tuning Matrix Ranks in Low-Rank Adaptation Based on Meta Learning</a>
-            <p class="authors"><a href="https://scholar.google.com/citations?hl=en&amp;user=D7EXgU0AAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Ruiyi Zhang</a>, <a href="https://tongclass.ac.cn/author/rushi-qiang/">Rushi Qiang</a>, <strong>Sai Ashish Somayajula</strong>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
-            <p><em>Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL), 2024</em></p>
-            <p class="publication-links"><a href="https://arxiv.org/pdf/2403.09113">Paper</a> / <a href="https://github.com/ruz048/AutoLoRA">Code</a></p>
-            <p>Uses meta-learning to learn selection variables for rank-one components, then thresholds those variables to determine the rank of each LoRA layer.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section-block research-publications">
-        <h3>Tracing model-generated text</h3>
-        <p>
-          As language models contribute more text to the information ecosystem, identifying model-generated content becomes part of understanding its provenance. Our watermarking work studies the tradeoff between detectability and semantic coherence.
-        </p>
-
-        <article class="paper-entry">
-          <div class="paper-media">
-            <img src="images/wateramark.png" alt="Token-specific watermarking overview">
-          </div>
-          <div class="paper-copy">
-            <a class="papertitle" href="Watermark/index.html">Token-Specific Watermarking with Enhanced Detectability and Semantic Coherence for Large Language Models</a>
-            <p class="authors"><a href="https://mignonjia.github.io">Mingjia Huo*</a>, <strong>Sai Ashish Somayajula*</strong>, <a href="https://youweiliang.github.io">Youwei Liang</a>, <a href="https://ruisizhang.com">Ruisi Zhang</a>, <a href="https://farinaz.eng.ucsd.edu">Farinaz Koushanfar</a>, <a href="https://pengtaoxie.github.io">Pengtao Xie</a></p>
-            <p><em>International Conference on Machine Learning (ICML), 2024</em></p>
-            <p class="publication-links"><a href="https://proceedings.mlr.press/v235/huo24a.html">Paper</a> / <a href="https://arxiv.org/pdf/2402.18059.pdf">PDF</a> / <a href="https://github.com/mignonjia/TS_watermark">Code</a> / <a href="Watermark/Presentation-Poster/Watermark_presentation.pdf">Slides</a> / <a href="Watermark/Presentation-Poster/Watermark-36X60.pdf">Poster</a> / <a href="https://www.youtube.com/watch?v=zkLE9ORmrlk">Video</a></p>
-            <p>Uses lightweight networks to generate token-specific watermarking logits and vocabulary-splitting ratios, jointly optimizing watermark detectability and the semantic quality of generated text.</p>
-          </div>
-        </article>
+      <section class="section-block" id="publications" aria-labelledby="research-areas-heading">
+        <h2 id="research-areas-heading">Explore my research</h2>
+        <div class="research-area-grid">
+          <a class="research-area" href="research-oracle.html">
+            <p class="eyebrow">Oracle · Enterprise AI</p>
+            <h2>Oracle research</h2>
+            <p class="research-area-focus">Helping people ask questions of enterprise data and investigate the answers.</p>
+            <p>Data agents that interpret business context, query databases, and support analysis. Includes OraPlan-SQL, SOMA-SQL, PLSQLBench, and work on operational insights.</p>
+            <span class="research-area-link">Explore Oracle research →</span>
+          </a>
+          <a class="research-area" href="research-phd.html">
+            <p class="eyebrow">UC San Diego · Doctoral research</p>
+            <h2>PhD research</h2>
+            <p class="research-area-focus">Adapting pre-trained models for trustworthy use in specialized domains.</p>
+            <p>Motivated by healthcare, my dissertation studied learning from limited data, adapting to new settings, and identifying model-generated text.</p>
+            <span class="research-area-link">Explore PhD research →</span>
+          </a>
+        </div>
       </section>
     </main>
+
+    <script>
+      // Preserve links to sections that moved to the focused research pages.
+      const researchSections = {
+        '#data-agents': 'research-oracle.html',
+        '#sql-publications': 'research-oracle.html#sql-publications',
+        '#phd': 'research-phd.html',
+        '#motivation': 'research-phd.html#motivation',
+        '#phd-publications': 'research-phd.html#phd-publications'
+      };
+      if (researchSections[location.hash]) location.replace(researchSections[location.hash]);
+    </script>
 
     <footer class="site-footer">
       <p>I dedicate the knowledge I gain for the betterment of this society. My gratitude to the higher power that guides me on the right path!</p>

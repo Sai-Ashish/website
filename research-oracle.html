@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Sai Ashish Somayajula">
+    <meta name="description" content="Enterprise AI research at Oracle: semantic context, NL2SQL, executable PL/SQL evaluation, and data agents for operational insights.">
+    <title>Oracle Research | Sai Ashish Somayajula</title>
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="stylesheet.css?v=research-areas-20261227">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="nav-shell">
+        <a class="brand" href="index.html">Sai Ashish Somayajula</a>
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="news.html">News</a>
+          <a class="is-active" aria-current="location" href="research.html">Research</a>
+          <a href="experience.html">Experience</a>
+          <a href="talks.html">Talks</a>
+          <a href="https://saiashish116.wixsite.com/website">My Writings</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="content-shell">
+      <nav class="research-tabs" aria-label="Research areas">
+        <a href="research.html">Overview</a>
+        <a class="is-active" aria-current="page" href="research-oracle.html">Oracle research</a>
+        <a href="research-phd.html">PhD research</a>
+      </nav>
+      <section class="page-heading research-intro">
+        <p class="eyebrow">Oracle · Enterprise AI</p>
+        <h1>Oracle research</h1>
+        <p class="research-lead">My enterprise AI work at Oracle focuses on <strong>data agents that help people query, analyze, and understand their data</strong>.</p>
+        <p>I worked with product and engineering teams on systems that interpret business context, retrieve evidence, and carry out analysis. The work spans the meaning of a question, the database operations needed to answer it, and the investigation that follows.</p>
+        <nav class="research-nav" aria-label="Oracle research sections">
+          <a href="#enterprise-context">Enterprise context</a>
+          <a href="#database-reasoning">Database reasoning</a>
+          <a href="#insights">Operational insights</a>
+          <a href="#sql-publications">Publications &amp; resources</a>
+        </nav>
+      </section>
+
+      <section class="section-block research-story" id="enterprise-context">
+        <h2>Understanding enterprise context</h2>
+        <p>A business question depends on definitions that a database schema alone may not capture. My work includes an ontology-driven semantic store that maps entities, metrics, relationships, and domain rules to enterprise data, giving an agent context for interpreting a request.</p>
+      </section>
+
+      <section class="section-block research-story" id="database-reasoning">
+        <h2>Querying and evaluating databases</h2>
+        <p>I co-led <a href="papers/oraplan-sql.html">OraPlan-SQL</a>, which uses explicit planning for complex bilingual NL2SQL, and <a href="papers/soma-sql.html">SOMA-SQL</a>, which uses synthetic query logs and targeted database probes to resolve ambiguity. OraPlan-SQL won the <a href="https://sig4kg.github.io/archer-bench/">2025 Archer NL2SQL Challenge</a>; SOMA-SQL <a href="https://blogs.oracle.com/cloud-infrastructure/oci-gen-ai-tops-spider-2-lite">reached #1 on Spider 2.0 Lite in April 2026</a>.</p>
+        <p>I also contributed to <a href="papers/plsqlbench.html">PLSQLBench</a>, an execution-based benchmark for generating, modifying, debugging, and repairing PL/SQL programs in single-turn and multi-turn settings.</p>
+      </section>
+
+      <section class="section-block research-story" id="insights">
+        <h2>Investigating operational issues</h2>
+        <p>I architected and led the development of an insights agent combining enterprise data, logs, documentation, and business context to identify anomalies and investigate root causes. I partnered with product and engineering teams to integrate it into support workflows, reducing root cause analysis from hours to a few minutes.</p>
+      </section>
+
+      <section class="section-block research-publications" id="sql-publications">
+        <h2>Selected publications and resources</h2>
+        <p>The papers below describe our work on query planning, ambiguity resolution, and evaluation of executable database programs.</p>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <a href="images/sql/oraplan-archer-leaderboard.jpg" aria-label="View full-size Archer leaderboard figure">
+              <img class="sql-thumbnail" src="images/sql/oraplan-archer-leaderboard.jpg" width="2000" height="800" loading="lazy" alt="OraPlan-SQL placed first in English and Chinese on the 2025 Archer Challenge.">
+            </a>
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="papers/oraplan-sql.html">OraPlan-SQL: A Planning-Centric Framework for Complex Bilingual NL2SQL Reasoning</a>
+            <p class="authors"><a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://blogs.oracle.com/authors/syed-fahad-allam-shah/">Syed Fahad Allam Shah</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
+            <p><em>IJCKG 2025 · Proceedings published in 2026, pp. 537–544</em></p>
+            <p class="publication-links"><a href="https://doi.org/10.1007/978-981-95-5009-8_39">Paper</a> / <a href="https://arxiv.org/pdf/2510.23870">PDF</a> / <a href="https://sig4kg.github.io/archer-bench/">Leaderboard</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=22">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=1065">Video</a> / <a href="https://blogs.oracle.com/cloud-infrastructure/oracle-wins-archer-nl2sql-challenge">Oracle article</a></p>
+            <p>OraPlan-SQL generates stepwise natural-language plans before producing SQL. It combines feedback-guided planner prompt refinement, bilingual entity-linking guidelines, and majority voting over the execution results of queries generated from diverse plans.</p>
+          </div>
+        </article>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <a href="images/sql/soma-sql-leaderboard.jpg" aria-label="View full-size SOMA-SQL leaderboard screenshot">
+              <img class="sql-thumbnail" src="images/sql/soma-sql-leaderboard.jpg" width="1150" height="597" loading="lazy" alt="Spider 2.0 Lite leaderboard with Oracle’s SOMA-SQL highlighted in first place at 72.02% execution accuracy in April 2026.">
+            </a>
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="papers/soma-sql.html">SOMA-SQL: Resolving Multi-Source Ambiguity in NL-to-SQL via Synthetic Log and Execution Probing</a>
+            <p class="authors"><strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <a href="https://blogs.oracle.com/authors/chuanlei/">Chuan Lei</a>, <a href="https://aclanthology.org/people/fjona-parllaku/">Fjona Parllaku</a>, <a href="https://aclanthology.org/people/daniel-garcia/">Daniel Garcia</a>, <a href="https://aclanthology.org/people/rongguang-wang/">Rongguang Wang</a>, <a href="https://blogs.oracle.com/authors/syed-fahad-allam-shah/">Syed Fahad Allam Shah</a>, <a href="https://blogs.oracle.com/authors/ankanbansal/">Ankan Bansal</a>, <a href="https://aclanthology.org/people/sujeeth-bharadwaj/">Sujeeth Bharadwaj</a>, <a href="https://blogs.oracle.com/authors/taotsheng/">Tao Sheng</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
+            <p><em>arXiv preprint, June 2026</em></p>
+            <p class="publication-links"><a href="https://arxiv.org/abs/2606.11424">Paper</a> / <a href="https://arxiv.org/pdf/2606.11424">PDF</a> / <a href="https://spider2-sql.github.io/">Leaderboard</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=43">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=2013">Video</a> / <a href="https://blogs.oracle.com/cloud-infrastructure/oci-gen-ai-tops-spider-2-lite">Oracle article</a></p>
+            <p>SOMA-SQL uses synthetic query logs and targeted database probes to resolve ambiguity across questions, schemas, and candidate SQL interpretations. It uses the resulting evidence for SQL selection and repair, and ranked first on Spider 2.0 Lite in April 2026 with 72.02% execution accuracy.</p>
+          </div>
+        </article>
+
+        <article class="paper-entry">
+          <div class="paper-media">
+            <a href="papers/plsqlbench.html#product-report">
+              <img class="sql-thumbnail" src="images/sql/plsqlbench-report-thumb.jpg" width="540" height="360" loading="lazy" alt="See how PLSQLBench tests a sales report as date filtering and stock warnings are added.">
+            </a>
+          </div>
+          <div class="paper-copy">
+            <a class="papertitle" href="papers/plsqlbench.html">PLSQLBench: Benchmarking LLM Systems for Executable Procedural Database Programming</a>
+            <p class="authors"><a href="https://mariannemliu.github.io/">Marianne Menglin Liu</a>, <a href="https://www.cs.cmu.edu/~lboytsov/">Leonid Boytsov</a>, <a href="https://aclanthology.org/people/daniel-w-peterson/">Daniel W. Peterson</a>, <a href="https://aclanthology.org/people/pramuditha-perera/">Pramuditha Perera</a>, <a href="https://aclanthology.org/people/rongguang-wang/">Rongguang Wang</a>, <strong><a href="index.html">Sai Ashish Somayajula</a></strong>, <a href="https://aclanthology.org/people/syed-hamza-rafique/">Syed Hamza Rafique</a>, <a href="https://aclanthology.org/people/rohit-saini/">Rohit Saini</a>, <a href="https://aclanthology.org/people/shubham-pathak/">Shubham Pathak</a>, <a href="https://aclanthology.org/people/sujeeth-bharadwaj/">Sujeeth Bharadwaj</a>, <a href="https://blogs.oracle.com/authors/taotsheng/">Tao Sheng</a>, <a href="https://aclanthology.org/people/graham-horwood/">Graham Horwood</a>, <a href="https://aclanthology.org/people/fahad-shah/">Fahad Shah</a>, <a href="https://blogs.oracle.com/authors/ankanbansal/">Ankan Bansal</a>, <a href="https://blogs.oracle.com/authors/sujithravi/">Sujith Ravi</a>, <a href="https://www.cis.upenn.edu/~danroth/">Dan Roth</a></p>
+            <p><em>EMNLP 2026 Industry Track, pp. 2625–2646</em></p>
+            <p class="publication-links"><a href="https://aclanthology.org/2026.emnlp-industry.155/">Paper</a> / <a href="https://aclanthology.org/2026.emnlp-industry.155.pdf">PDF</a> / <a href="https://github.com/oracle-samples/plsqlbench">Code</a> / <a href="https://github.com/oracle-samples/plsqlbench/tree/main/datasets">Dataset</a> / <a href="https://plsqlbench.github.io/#leaderboard">Leaderboard</a> / <a href="https://github.com/oracle-samples/plsqlbench/archive/refs/heads/main.zip">Download</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.pdf#page=49">Slides</a> / <a href="data/talks/grounded-enterprise-ai-ucsd.mp4#t=2175">Video</a></p>
+            <p>PLSQLBench evaluates read-only PL/SQL generation, modification, debugging, and repair through execution-based tests. The full benchmark contains 2,865 instances, including 271 multi-turn conversations; the public release contains 2,391 development instances.</p>
+          </div>
+        </article>
+      </section>
+
+      <nav class="research-next" aria-label="More research">
+        <a href="research.html">← Research overview</a>
+        <a href="research-phd.html">PhD research →</a>
+      </nav>
+    </main>
+
+    <footer class="site-footer">
+      <p>I dedicate the knowledge I gain for the betterment of this society. My gratitude to the higher power that guides me on the right path!</p>
+    </footer>
+  </body>
+</html>
