@@ -1,0 +1,251 @@
+/* Talks: a featured lecture followed by chronological presentation cards. */
+.talks-heading {
+  padding-bottom: 32px;
+}
+
+.talks-heading > p:last-of-type {
+  color: var(--muted);
+}
+
+.talk-year-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.talk-year-nav a {
+  padding: 5px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.talk-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 40px;
+  padding: 36px;
+  border-radius: 12px;
+  background: #183b32;
+  color: #fff;
+}
+
+.talk-feature .eyebrow {
+  margin-bottom: 18px;
+  color: #c6e7af;
+}
+
+.talk-feature-venue {
+  margin: 0 0 10px;
+  color: #d5e6df;
+  font-size: 15px;
+}
+
+.talk-feature h2 {
+  margin: 0 0 16px;
+  font-size: clamp(28px, 3.2vw, 38px);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.talk-feature-subtitle {
+  margin: 0 0 16px;
+  line-height: 1.5;
+}
+
+.talk-feature-summary {
+  margin: 0 0 24px;
+  color: #d5e6df;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.talk-feature-preview {
+  min-width: 0;
+  margin: 0;
+}
+
+.talk-feature-preview a {
+  display: block;
+  border-radius: 7px;
+}
+
+.talk-feature-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+  background: white;
+}
+
+.talk-feature-preview figcaption {
+  margin-top: 10px;
+  color: #d5e6df;
+  font-size: 13px;
+}
+
+.talk-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.talk-resource {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 42px;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #f8fafb;
+  color: var(--link);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.talk-resource:hover {
+  border-color: var(--link);
+  color: var(--link);
+  background: #edf4fb;
+}
+
+.talk-resource span {
+  font-size: 17px;
+  line-height: 1;
+}
+
+.talk-feature .talk-resource {
+  border-color: #93b2a7;
+  background: transparent;
+  color: white;
+}
+
+.talk-feature .talk-resource-primary {
+  border-color: white;
+  background: white;
+  color: #183b32;
+}
+
+.talk-feature .talk-resource:hover {
+  border-color: white;
+  background: #e0ede4;
+  color: #183b32;
+}
+
+.talks-page a:focus-visible {
+  outline: 3px solid #1772d0;
+  outline-offset: 4px;
+}
+
+.talk-feature a:focus-visible {
+  outline-color: #c6e7af;
+}
+
+.talk-year-group {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 28px;
+  padding-top: 36px;
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+}
+
+.talk-year-label h2 {
+  margin: 0;
+  color: var(--muted);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.talk-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.talk-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.talk-date {
+  display: block;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.talk-card h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.talk-venue {
+  margin: 0 0 6px;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.talk-context {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.talk-card .talk-resources {
+  margin-top: auto;
+  padding-top: 24px;
+}
+
+@media (max-width: 900px) {
+  .talk-feature {
+    gap: 24px;
+    padding: 28px;
+  }
+
+  .talk-year-group {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 650px) {
+  .talk-feature,
+  .talk-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .talk-feature {
+    padding: 24px;
+  }
+
+  .talk-feature-preview {
+    max-width: 520px;
+  }
+
+  .talk-card {
+    padding: 22px;
+  }
+
+  .talk-year-group {
+    padding-top: 28px;
+    margin-top: 28px;
+  }
+}
